@@ -1,0 +1,28 @@
+{
+  "name": "authentication-class2",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "2nd lecture",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hkgohil/kirat-authentication-2.git"
+  },
+  "keywords": [
+    "hk"
+  ],
+  "author": "hkgohil",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hkgohil/kirat-authentication-2/issues"
+  },
+  "homepage": "https://github.com/hkgohil/kirat-authentication-2#readme",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
